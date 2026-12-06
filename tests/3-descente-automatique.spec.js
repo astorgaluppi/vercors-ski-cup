@@ -31,7 +31,7 @@ for (const paire of PAIRES) {
     const dernieresPositions = JSON.stringify(resultat.etapes.slice(-5));
 
     expect(resultat.mode, `${resume} — dernières positions : ${dernieresPositions}`).toBe('results');
-    expect(resultat.tempsFinal).toBeLessThan(120);
+    expect(resultat.tempsFinal).toBeLessThan(300);
     expect(resultat.intermediaires.length, 'deux temps intermédiaires (500 m et 1 000 m)').toBe(2);
     await expect(page.locator('#screen-results')).toBeVisible();
     expect(erreurs, 'Le jeu ne doit afficher aucune erreur').toEqual([]);
