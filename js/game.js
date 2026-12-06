@@ -9,7 +9,7 @@
 
   // ---------- Réglages (valeurs de la spec, à ajuster en jouant) ----------
   const CFG = {
-    timeLimit: 120,
+    timeLimit: 300,
     screenMeters: 34,          // largeur de piste visible à l'écran
     skierScreenFrac: 0.27,     // skieur dans le tiers haut
     skierPx: 50,               // hauteur du skieur à l'écran (px)
